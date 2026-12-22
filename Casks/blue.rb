@@ -1,4 +1,4 @@
-cask "bookotekablue" do
+cask "blue" do
   version "1.0.0"
   sha256 "43e7954ca746b4e24d9a0fa703bf492d00f06bc1fa75b21723c08386164518f7"
 
