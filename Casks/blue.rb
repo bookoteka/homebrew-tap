@@ -1,9 +1,8 @@
-!!!! plik do zaktualizowania
 cask "bookotekablue" do
   version "1.0.0"
- ! sha256 "75d3f2daed2dc5218970b918f261290270da15b39fc9b081e5fe2730ae367f5d"
+  sha256 "43e7954ca746b4e24d9a0fa703bf492d00f06bc1fa75b21723c08386164518f7"
 
- ! url "https://github.com/bookoteka/bookoteka/releases/download/v#{version}/Bookoteka_#{version}_aarch64.dmg"
+  url "https://github.com/bookoteka/blue/releases/download/v#{version}/bookotekablue_#{version}_aarch64.dmg"
   name "BookotekaBlue"
   desc "Aplikacja do zarządzania biblioteką i czytelnictwem w wersji rozszerzonej"
   homepage "https://github.com/bookoteka/blue"
@@ -26,4 +25,4 @@ cask "bookotekablue" do
   end
 end
 
-# ! https://github.com/bookoteka/bookoteka/releases/download/v1.0.3/bookoteka_1.0.3_aarch64.dmg
+# https://github.com/bookoteka/blue/releases/download/v1.0.0/bookotekablue_1.0.0_aarch64.dmg
