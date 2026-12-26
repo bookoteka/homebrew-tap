@@ -1,6 +1,6 @@
 cask "bookoteka" do
-  version "1.0.3"
-  sha256 "75d3f2daed2dc5218970b918f261290270da15b39fc9b081e5fe2730ae367f5d"
+  version "1.0.4"
+  sha256 "4ac324851e1ccee28b5c1fedab294d3a490f07a7306c9788de4eeeaa81140196"
 
   url "https://github.com/bookoteka/bookoteka/releases/download/v#{version}/Bookoteka_#{version}_aarch64.dmg"
   name "Bookoteka"
@@ -16,4 +16,4 @@ cask "bookoteka" do
   ]
 end
 
-# https://github.com/bookoteka/bookoteka/releases/download/v1.0.3/bookoteka_1.0.3_aarch64.dmg
+# https://github.com/bookoteka/bookoteka/releases/download/v1.0.4/bookoteka_1.0.4_aarch64.dmg
