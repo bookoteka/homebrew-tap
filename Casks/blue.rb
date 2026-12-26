@@ -1,6 +1,6 @@
 cask "blue" do
-  version "1.0.0"
-  sha256 "43e7954ca746b4e24d9a0fa703bf492d00f06bc1fa75b21723c08386164518f7"
+  version "1.0.1"
+  sha256 "3c218ec2f001a441997c60f6e0245c6814c4480be6970b1ea77981e5e2b7efa4"
 
   url "https://github.com/bookoteka/blue/releases/download/v#{version}/bookotekablue_#{version}_aarch64.dmg"
   name "BookotekaBlue"
@@ -25,4 +25,4 @@ cask "blue" do
   end
 end
 
-# https://github.com/bookoteka/blue/releases/download/v1.0.0/bookotekablue_1.0.0_aarch64.dmg
+# https://github.com/bookoteka/blue/releases/download/v1.0.1/bookotekablue_1.0.1_aarch64.dmg
